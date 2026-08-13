@@ -4,6 +4,8 @@
 
 ![上市产品价格合并工具界面](docs/screenshot.png)
 
+[在线体验](https://tuotuohomes-star.github.io/listed-product-price-merge-tool/) · [下载最新版本](https://github.com/tuotuohomes-star/listed-product-price-merge-tool/releases/latest)
+
 ## 功能特点
 
 - 保留价格列表中的全部物料及原有顺序。
